@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Waypoint",
+    "slug": "expo-live-tracking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.waypoint"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.waypoint"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Waypoint uses your location to show where you are on the map and to share your position with the customer while you are on a delivery.",
+          "locationAlwaysAndWhenInUsePermission": "Waypoint keeps sharing your location during an active delivery, even when the app is closed or not in use, so the customer sees an accurate arrival time. Sharing stops when the delivery ends.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ]
+    ],
+    "scheme": "waypoint",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
