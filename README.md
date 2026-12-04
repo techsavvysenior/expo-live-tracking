@@ -1,4 +1,17 @@
-# Waypoint: live delivery tracking for iOS, Android and web
+<p align="center">
+  <img src="docs/media/banner.png" alt="Waypoint, live delivery tracking for iOS, Android and web" width="100%">
+</p>
+
+<h1 align="center">Waypoint</h1>
+<p align="center"><b>Live delivery tracking for iOS, Android and web</b></p>
+
+<p align="center">
+  <a href="https://github.com/techsavvysenior/expo-live-tracking/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/techsavvysenior/expo-live-tracking/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Realtime%20%2B%20RLS-3FCF8E?logo=supabase&logoColor=white">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+</p>
 
 A production-style live tracking app built with **Expo (React Native)**, **Expo Router**, **react-native-maps** and **Supabase**. One app, two sides:
 
@@ -9,11 +22,30 @@ It runs in **demo mode with zero setup**: a simulated courier rides a sample rou
 
 > This is a public sample project by Adil Hussain, written to show how I build location features in mobile apps. It is not client work, and the route and names in the demo are made up.
 
-| Customer, live | Customer, dark | Delivered | Driver, sharing | Offline queue | Location disclosure |
-| --- | --- | --- | --- | --- | --- |
-| ![Live tracking](docs/screenshots/track-live.png) | ![Live tracking, dark](docs/screenshots/track-live-dark.png) | ![Delivered](docs/screenshots/track-delivered.png) | ![Driver](docs/screenshots/driver-sharing-dark.png) | ![Offline queue](docs/screenshots/driver-offline-queue.png) | ![Disclosure](docs/screenshots/location-disclosure.png) |
+## See it in action
 
-Screenshots are from the web build (`npx expo export --platform web`), which draws the route on a schematic street grid. On iOS and Android the same screens use Apple Maps and Google Maps through react-native-maps.
+<table>
+  <tr>
+    <td width="40%" align="center"><img src="docs/media/demo.gif" alt="Opening a live order: the courier glides along the route, the traveled part fades and the ETA counts down" width="300"></td>
+    <td>
+
+**Open an order and follow the courier**
+
+1. The marker glides between GPS updates and stays snapped to the route.
+2. The traveled part of the route fades behind the courier.
+3. The ETA counts down smoothly instead of jumping at every red light.
+
+<sub>Recorded from the web build in demo mode. The tap is at real speed, the ride is sped up 5x for the GIF (the demo itself already runs six times faster than real time).</sub>
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/media/screens.png" alt="Six screens: live map with ETA, dark mode, delivered with progress steps, the location disclosure, driver status and the offline queue" width="100%">
+</p>
+
+<sub>Screenshots are from the web build (`npx expo export --platform web`), which draws the route on a schematic street grid. On iOS and Android the same screens use Apple Maps and Google Maps through react-native-maps.</sub>
 
 ## What it shows
 
