@@ -1,0 +1,21 @@
+# Local development config for `supabase start`. See https://supabase.com/docs/guides/local-development
+project_id = "waypoint"
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+major_version = 17
+
+[realtime]
+enabled = true
+
+[auth]
+site_url = "waypoint://"
+
+# Six-digit email codes (the app uses signInWithOtp + verifyOtp, no magic-link deep links).
+[auth.email]
+enable_signup = true
+otp_length = 6
+otp_expiry = 600
